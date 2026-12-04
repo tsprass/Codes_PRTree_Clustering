@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.tmp
+*.log
+Rplots.pdf
+data/raw_cvm/
+data/exogenous/*.csv

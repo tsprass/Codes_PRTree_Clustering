@@ -1,0 +1,28 @@
+=== Monte Carlo Simulation Summary (Section 4) ===
+Total replications: 200
+PRTree + PAM: Mean ARI = 0.994 (95% CI: 0.991--0.998), Mean NMI = 0.997, Perfect recovery = 95.5%
+Imperfect PRTree + PAM replications (9 of 200): 8, 29, 47, 89, 103, 106, 109, 131, 159
+
+--- Confusion Counts (True_Cluster -> Aligned_Cluster) ---
+ True_Cluster Aligned_Cluster Occurrences
+            B              A2           8
+           A2              A1           4
+           A2               B           1
+            C              A2           1
+
+--- Misclassified Series Detail ---
+ Seed Series True_Cluster PRTree_Cluster Aligned_Cluster Dest_Composition
+    8   B_01            B              2              A2        A2=2, B=1
+   29  A2_01           A2              1              A1       A1=2, A2=2
+   29  A2_02           A2              1              A1       A1=2, A2=2
+   29   B_01            B              2              A2              B=2
+   29   B_02            B              2              A2              B=2
+   47  A2_01           A2              1              A1       A1=2, A2=2
+   47  A2_02           A2              1              A1       A1=2, A2=2
+   47   C_03            C              4              A2              C=1
+   89   B_02            B              2              A2        A2=2, B=1
+  103  A2_02           A2              3               B        A2=1, B=4
+  106   B_02            B              2              A2        A2=2, B=1
+  109   B_01            B              2              A2        A2=2, B=1
+  131   B_04            B              2              A2        A2=2, B=1
+  159   B_04            B              2              A2        A2=2, B=1

@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\caption{Adjusted Rand Index (ARI) and Normalized Mutual Information (NMI) averaged over the clustering algorithms, by dissimilarity measure.}
+\label{tab:overall_summary}
+\begin{threeparttable}
+\begin{tabular}{lcccc}
+\toprule
+Dissimilarity & Mean ARI & SD of mean ARI\tnote{a} & Mean NMI & Mean perfect-recovery rate (\%)\\
+\midrule
+PRTree      & \textbf{0.987} & \textbf{0.007} & \textbf{0.994} & \textbf{91.9} \\
+Correlation & 0.959 & 0.023 & 0.981 & 75.9 \\
+ACF         & 0.849 & 0.047 & 0.930 & 17.4 \\
+DTW         & 0.775 & 0.072 & 0.899 & 1.5 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\footnotesize
+\item[a] Standard deviation of the algorithm-level mean ARI across the clustering algorithms, used here as a measure of sensitivity to the choice of clustering algorithm rather than as a replication-level standard error.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

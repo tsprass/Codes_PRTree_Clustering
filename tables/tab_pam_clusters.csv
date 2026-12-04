@@ -1,0 +1,8 @@
+"Cluster","n_funds","Medoid","Members","Root_Features"
+1,3,"BTG Dólar (1)","BTG Dólar (1); Bradesco Dólar (2); JPMorgan Global Macro (7)","Dolar, IMA-S"
+2,6,"BTG MFS Prudent (12)","Sharp Long Short (3); Kapitalo Alpha Global (9); Vinland Macro (10); BTG MFS Prudent (12); Quantitas Maldivas (13); A1 Hedge (18)","IMA-S"
+3,5,"BlackRock High Income (15)","Western US 500 (4); BlackRock High Income (15); Trend Emergentes (21); Empiricus Commodities (23); Citrino Global (24)","S&P_500, IMA-S, MSCI Emerging Markets ETF, Ouro"
+4,5,"Apex Long Biased (11)","Ibiuna Long Biased (5); Apex Long Biased (11); Empiricus Ouro (16); Oceana Long Biased (17); Patria Long Biased (19)","IMA-S, UTIL, Ouro"
+5,1,"Exploritas LatAm (6)","Exploritas LatAm (6)","IMA-S"
+6,3,"UBS Ibovespa (8)","UBS Ibovespa (8); Navi Long Biased (14); SPX Ações (25)","IBrX100, Ibovespa"
+7,2,"Itaú Commodities (22)","Trend Commodities (20); Itaú Commodities (22)","IMA-S"

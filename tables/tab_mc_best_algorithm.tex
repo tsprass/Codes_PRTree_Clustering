@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\caption{Detailed external-validation statistics for each dissimilarity measure combined with its best clustering algorithm (PAM in every case). PA(0.80) and PA(0.90) denote the proportion of replications with ARI at or above 0.80 and 0.90, respectively.}
+\label{tab:best_algorithm}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+Dissimilarity & Mean ARI & Median ARI & Min ARI & PA(0.80) & PA(0.90) & Perfect recovery (\%)\\
+\midrule
+PRTree      & \textbf{0.994} & 1.000 & 0.822 & 100.0 & 95.5 & \textbf{95.5} \\
+Correlation & 0.991 & 1.000 & 0.822 & 100.0 & 95.0 & 95.0 \\
+ACF         & 0.919 & 0.934 & 0.600 & 98.5 & 70.0 & 23.0 \\
+DTW         & 0.846 & 0.847 & 0.724 & 98.5 & 5.5 & 5.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
