@@ -1,6 +1,6 @@
 # Exogenous Market Predictors (`data/exogenous/`)
 
-The $p = 17$ daily exogenous market series used in Section 5 (May 2024 – May 2026) are **not redistributed** in this repository to respect third-party data providers' terms of service.
+The *p* = 17 daily exogenous market series used in Section 5 (May 2024 – May 2026) are **not redistributed** in this repository to respect third-party data providers' terms of service.
 
 > **Note:** Pre-computed model outputs (`results/application_fit.rds`, `results/application_clustering.rds`, and `results/application_risk_stats.csv`) are included in the repository, so scripts `06 - Application - Tables and Numbers.R` and `07 - Application - Figures.R` can be executed directly without downloading these files.
 
@@ -35,4 +35,4 @@ To re-run `05 - Application - Run Analysis.R` from scratch, download the daily h
 | Variable name in code | Description | Expected filename |
 |---|---|---|
 | `IMA-S` | ANBIMA IMA-S (floating-rate Selic government bonds) | `IMAS-HISTORICO(Historico).csv` |
-| `IMAB5+` | ANBIMA IMA-B 5+ (inflation-linked IPCA bonds, maturity $\ge 5$ years) | `IMAB5MAIS-HISTORICO(Historico).csv` |
+| `IMAB5+` | ANBIMA IMA-B 5+ (inflation-linked IPCA bonds, maturity ≥ 5 years) | `IMAB5MAIS-HISTORICO(Historico).csv` |
