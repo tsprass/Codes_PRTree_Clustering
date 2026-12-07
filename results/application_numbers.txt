@@ -34,7 +34,7 @@ Exogenous predictors: p = 17 (Dolar, Ferro, IBrX100, ICON, IFNC, IMA-S, IMAB5+, 
             Western US 500 (4); BlackRock High Income (15); Trend Emergentes (21); Empiricus Commodities (23); Citrino Global (24)
               Ibiuna Long Biased (5); Apex Long Biased (11); Empiricus Ouro (16); Oceana Long Biased (17); Patria Long Biased (19)
                                                                                                               Exploritas LatAm (6)
-                                                                           UBS Ibovespa (8); Navi Long Biased (14); SPX Ações (25)
+                                                                           UBS Ibovespa (8); Navi Long Biased (14); SFX Ações (25)
                                                                                      Trend Commodities (20); Itaú Commodities (22)
 
 --- Cluster-Level Realized Risk / Return Summary (%) ---
@@ -79,6 +79,6 @@ Exogenous predictors: p = 17 (Dolar, Ferro, IBrX100, ICON, IFNC, IMA-S, IMAB5+, 
        5      Exploritas LatAm         -17.30       33.25     -44.52
        6          UBS Ibovespa          17.06       16.15     -14.23
        6      Navi Long Biased           6.82       13.76     -17.31
-       6             SPX Ações          12.37        8.46      -7.72
+       6             SFX Ações          12.37        8.46      -7.72
        7     Trend Commodities          20.84       17.67     -12.05
        7      Itaú Commodities          18.99       17.45     -12.64
