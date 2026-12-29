@@ -2,9 +2,9 @@
 
 Reproducible R code, datasets, simulation outputs, summary tables, and figures for the paper:
 
-> Alonso, C. O., & Prass, T. S. (2026). *Cross-Prediction Symmetry Distance: A Tree-Based Method for Time Series Clustering with Exogenous Variables*.
+> *Cross-Prediction Symmetry Distance: A Tree-Based Method for Time Series Clustering with Exogenous Variables*.
 
-Related R package: [PRTree](https://github.com/tsprass/PRTree) ([CRAN](https://CRAN.R-project.org/package=PRTree)).
+Related R package: [PRTree (CRAN)](https://CRAN.R-project.org/package=PRTree).
 
 > **Status:** All Monte Carlo simulation scripts, pre-computed simulation outputs and error diagnostics (Section 4), empirical application scripts and filtered datasets for the *N* = 25 Brazilian investment funds (Section 5), paper tables and figures, and supplementary repository-only figures/tables have been organized and verified.
 
@@ -91,20 +91,11 @@ The filtered daily quota panel for the *N* = 25 selected funds (`data/funds_dail
 ## Requirements
 
 - **R** (≥ 4.3)
-- **PRTree** (≥ 1.1.0) — [GitHub](https://github.com/tsprass/PRTree) / [CRAN](https://CRAN.R-project.org/package=PRTree)
+- **PRTree** (≥ 1.1.0) — [CRAN](https://CRAN.R-project.org/package=PRTree)
 - **CRAN packages:** `dplyr`, `tidyr`, `purrr`, `readr`, `stringr`, `tibble`, `ggplot2`, `scales`, `cluster`, `mclust`, `dtw`, `rugarch`, `truncnorm`, `pbapply`
 
 ---
 
 ## Citation
 
-If you use this code, please cite:
-
-```bibtex
-@misc{alonso2026crossprediction,
-  title  = {Cross-Prediction Symmetry Distance: A Tree-Based Method for Time Series Clustering with Exogenous Variables},
-  author = {Alonso, Caroline Oliveira and Prass, Taiane Schaedler},
-  year   = {2026},
-  note   = {Manuscript}
-}
-```
+Citation details will be added after double-blind peer review.
