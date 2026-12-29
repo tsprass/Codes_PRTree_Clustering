@@ -7,12 +7,12 @@
 #   Rscript "06 - Application - Tables and Numbers.R"
 #
 # Outputs:
-#   tables/tab_sample_funds.{csv,tex}         (Table 6: sample of N = 25 funds)
-#   tables/tab_fit_summary.{csv,tex}          (Table 7: in-sample PRTree fit)
-#   tables/tab_fit_per_fund.csv               (Per-fund RMSE, MAE, R2, splits)
+#   tables/tab_sample_funds.{csv,tex}         (Table 7: sample of N = 25 funds)
+#   tables/tab_fit_summary.{csv,tex}          (Supplementary: in-sample PRTree fit summary)
+#   tables/tab_fit_per_fund.csv               (Supplementary: per-fund RMSE, MAE, R2, splits)
 #   tables/tab_pam_clusters.{csv,tex}         (Table 8: PRTree/PAM clusters)
 #   tables/tab_ari_benchmarks.{csv,tex}       (Table 9: ARI vs benchmarks)
-#   tables/tab_cluster_risk_summary.csv       (Cluster-level realized risk/return)
+#   tables/tab_cluster_risk_summary.csv       (Supplementary: cluster-level realized risk/return)
 #   results/application_numbers.txt           (Text digest of Section 5 numbers)
 # ==============================================================================
 

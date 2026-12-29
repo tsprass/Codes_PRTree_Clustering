@@ -7,8 +7,8 @@
 #   Rscript "03 - Simulation - Figures.R"
 #
 # Outputs:
-#   figures/exogenas.pdf           (Figure 1: five exogenous variables X1..X5)
-#   figures/painel_simulacao.pdf   (Figure 2: 20 simulated series by cluster)
+#   figures/exogenas.pdf           (Supplementary figure: five exogenous variables X1..X5)
+#   figures/painel_simulacao.pdf   (Figure 1 in paper: 20 simulated series by cluster)
 # ==============================================================================
 
 suppressPackageStartupMessages({
@@ -25,7 +25,7 @@ X_df <- rep1$exogenous
 map_df <- rep1$map_df
 
 # ------------------------------------------------------------------------------
-# Figure 1: Simulated Exogenous Variables (X1..X5)
+# Supplementary Figure (Repository Only): Simulated Exogenous Variables (X1..X5)
 # ------------------------------------------------------------------------------
 
 exo_long <- X_df %>%
@@ -48,7 +48,7 @@ ggsave(
 )
 
 # ------------------------------------------------------------------------------
-# Figure 2: Simulated Panel of 20 Series Colored by True Latent Cluster
+# Figure 1 (Paper): Simulated Panel of 20 Series Colored by True Latent Cluster
 # ------------------------------------------------------------------------------
 
 series_long <- Y_df %>%
